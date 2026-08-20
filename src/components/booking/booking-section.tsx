@@ -213,7 +213,7 @@ export function BookingSection({
           </div>
 
           {/* ------------------------------------------------------- panel */}
-          <div className="panel p-5 sm:p-8">
+          <div className="panel min-w-0 p-5 sm:p-8">
             {request ? (
               <BookingConfirmation
                 request={request}
@@ -224,7 +224,7 @@ export function BookingSection({
               />
             ) : (
               <div className="flex flex-col gap-8">
-                <div className="flex flex-col gap-4">
+                <div className="flex min-w-0 flex-col gap-4">
                   <StepHeading index={1}>{content.stepDate}</StepHeading>
                   <DateSelector
                     days={days}
@@ -235,7 +235,7 @@ export function BookingSection({
                   />
                 </div>
 
-                <div className="flex flex-col gap-4">
+                <div className="flex min-w-0 flex-col gap-4">
                   <StepHeading index={2}>{content.stepTime}</StepHeading>
                   {selectedDateLabel ? (
                     <p className="-mt-2 text-sm text-muted-soft">{selectedDateLabel}</p>

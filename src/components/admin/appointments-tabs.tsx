@@ -35,7 +35,7 @@ export function AppointmentsTabs({ counts, panels }: AppointmentsTabsProps) {
       <div
         role="tablist"
         aria-label="Statut des rendez-vous"
-        className="-mx-1 flex gap-2 overflow-x-auto px-1 pb-1"
+        className="-mx-1 flex min-w-0 gap-2 overflow-x-auto px-1 pb-1"
       >
         {order.map((status) => {
           const selected = status === active;
@@ -79,6 +79,7 @@ export function AppointmentsTabs({ counts, panels }: AppointmentsTabsProps) {
           id={panelId(status)}
           aria-labelledby={tabId(status)}
           hidden={status !== active}
+          className="min-w-0"
         >
           {panels[status]}
         </div>

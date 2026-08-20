@@ -62,7 +62,7 @@ export function AppointmentsTable({
   }
 
   return (
-    <div className="flex flex-col gap-4">
+    <div className="flex min-w-0 flex-col gap-4">
       {/* ------------------------------------------------ mobile: stacked */}
       <ul className="flex flex-col gap-3 md:hidden">
         {appointments.map((item) => (
